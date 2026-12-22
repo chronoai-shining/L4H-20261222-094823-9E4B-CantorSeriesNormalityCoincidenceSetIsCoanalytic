@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "eeeb07dcc7468433aea62aecebf9ff3a1d95d141e1210fa7977c49288be5362e",
-      "source": {
-        "revision": "9375dba2a7adbffb57a7f938a88ca4e6fe19ece1",
-        "path": "README.md",
-        "sha256": "0c77402c5387a5e74d5bd286f65c6f19770eb76e5c740408a7a2d69bb6d37684",
-        "authors": [
-          "Sohail Farhangi",
-          "Bill Mance"
-        ],
-        "locator": "Page 4, Section 1.1, Question 1.4, claim that the set is co-analytic",
-        "prior_credit": "Sohail Farhangi and Bill Mance state this in Question 1.4 of the selected edition as evident, without a written proof."
-      },
       "reading": {
         "en": {
           "statement": "The set $S=\\{Q\\in\\mathbb N_{\\ge2}^{\\mathbb N}:\\mathcal N(Q)=\\mathcal{DN}(Q)\\}$ of basic sequences for which $Q$-normality and $Q$-distribution normality coincide is co-analytic: its complement $\\mathbb N^{\\mathbb N}\\setminus S$ is an analytic subset of the Baire space.",
@@ -36,7 +23,44 @@
           "title": "康托级数基中正规性与分布正规性一致之集的余解析性",
           "value": "该断言把问题 1.4 所研究的集合置于余解析层次，这正是博雷尔性问题的意义所在：由 Suslin 定理，余解析集是博雷尔集当且仅当它也是解析集。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Sequences with a term below two lie in the complement; they form an open set of the Baire space, which is analytic, so they do not affect the claim.",
+        "correspondence": {
+          "conclusion": "The complement of the set in the space of sequences of natural numbers is an analytic set.",
+          "correspondence": "Question 1.4 states that the set of basic sequences with equal sets of normal and distribution normal digit sequences is co-analytic, that is, its complement in the Baire space is analytic. The Lean target asserts that the complement of normalityCoincidenceSet is an analytic set in the sense of Mathlib, a continuous image of the space of sequences of natural numbers or empty, for the product topology, which is the Baire space.",
+          "definitions": "cantorPrefixProduct gives the product of the first terms of a basic sequence. IsCantorDigitSequence requires every digit to lie below the matching term and infinitely many digits to lie below the largest allowed digit. cantorSeriesValue is the sum of each digit divided by the product of the terms up to its position. cantorBlockExpectation is the expected number of occurrences of a block over the first start positions, counting only positions where every digit of the block is allowed, and cantorBlockCount is the actual number of occurrences. IsCantorNormal asks that their ratio tend to one for every nonempty block whose expected number diverges. IsUniformlyDistributedModOne asks that the proportion of terms whose fractional part lies in each half-open subinterval of the unit interval tend to its length, and IsCantorDistributionNormal applies it to the products of the first terms times the value of the digit sequence. normalityCoincidenceSet collects the sequences with all terms at least two on which the two notions agree for every digit sequence.",
+          "hypotheses": "No hypotheses beyond the definition of the set from the digit expansions.",
+          "reviewer": "site-review-ACkd34FbbKwmIDp4j4zzAa-kNXD67hZBSJzsU1V_yDA",
+          "scope": "The whole set of basic sequences, with no restriction to bounded or dynamically generated sequences.",
+          "source_statement": "Page 4, Section 1.1, Question 1.4, claim that the set is co-analytic: Clearly, $S$ is co-analytic."
+        },
+        "dependencies": "Mathlib with file-scope definitions of digit sequences for a basic sequence, the value of a Cantor series, the expected and actual numbers of occurrences of a block of digits, normality, uniform distribution modulo one, distribution normality and the set of basic sequences on which normality and distribution normality agree.",
+        "domains": "Sequences of natural numbers with the product of discrete topologies and, for each basic sequence, all of its digit sequences that do not end in maximal digits.",
+        "evidence": {
+          "audit_sha256": "001311bdcd9520dd0ed45983f34ef7af715163c85f4a0ac5ab8eb2cd17fec9a3",
+          "owner_pull_request": 1,
+          "proposal_sha256": "44d9b47d4e87c232c0d2c863926b31abd9c1e4cff2f12cbd25d75c294c38b9e8"
+        },
+        "nonvacuity": "The set is neither empty nor the whole space. Every sequence with a single repeated term of at least two lies in it, which the edition on page 3 calls a restatement of the theorem of Wall, its Theorem 1.1, and so does every periodic basic sequence, by the result of Airey and Mance recalled on pages 3 and 4. A basic sequence whose reciprocals have a finite sum lies outside it: then every expected count stays bounded, so every digit sequence is normal, while the digit sequence of zeros has value zero and is not distribution normal.",
+        "preparer": "site-publication-9375dba2a7adbffb57a7f938a88ca4e6fe19ece1",
+        "reviewer": "site-review-ACkd34FbbKwmIDp4j4zzAa-kNXD67hZBSJzsU1V_yDA",
+        "source_sha256": "0c77402c5387a5e74d5bd286f65c6f19770eb76e5c740408a7a2d69bb6d37684",
+        "target_digest": "eeeb07dcc7468433aea62aecebf9ff3a1d95d141e1210fa7977c49288be5362e"
+      },
+      "source": {
+        "authors": [
+          "Sohail Farhangi",
+          "Bill Mance"
+        ],
+        "locator": "Page 4, Section 1.1, Question 1.4, claim that the set is co-analytic",
+        "path": "README.md",
+        "prior_credit": "Sohail Farhangi and Bill Mance state this in Question 1.4 of the selected edition as evident, without a written proof.",
+        "revision": "9375dba2a7adbffb57a7f938a88ca4e6fe19ece1",
+        "sha256": "0c77402c5387a5e74d5bd286f65c6f19770eb76e5c740408a7a2d69bb6d37684"
+      },
+      "state": "ready",
+      "target_digest": "eeeb07dcc7468433aea62aecebf9ff3a1d95d141e1210fa7977c49288be5362e"
     }
   }
 }
