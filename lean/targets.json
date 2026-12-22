@@ -9,5 +9,34 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-094823-9E4B-CantorSeriesNormalityCoincidenceSetIsCoanalytic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "eeeb07dcc7468433aea62aecebf9ff3a1d95d141e1210fa7977c49288be5362e",
+      "source": {
+        "revision": "9375dba2a7adbffb57a7f938a88ca4e6fe19ece1",
+        "path": "README.md",
+        "sha256": "0c77402c5387a5e74d5bd286f65c6f19770eb76e5c740408a7a2d69bb6d37684",
+        "authors": [
+          "Sohail Farhangi",
+          "Bill Mance"
+        ],
+        "locator": "Page 4, Section 1.1, Question 1.4, claim that the set is co-analytic",
+        "prior_credit": "Sohail Farhangi and Bill Mance state this in Question 1.4 of the selected edition as evident, without a written proof."
+      },
+      "reading": {
+        "en": {
+          "statement": "The set $S=\\{Q\\in\\mathbb N_{\\ge2}^{\\mathbb N}:\\mathcal N(Q)=\\mathcal{DN}(Q)\\}$ of basic sequences for which $Q$-normality and $Q$-distribution normality coincide is co-analytic: its complement $\\mathbb N^{\\mathbb N}\\setminus S$ is an analytic subset of the Baire space.",
+          "title": "Co-analyticity of the set of Cantor series bases where normality and distribution normality agree",
+          "value": "The claim places the set studied in Question 1.4 at the co-analytic level, which is what gives the Borel question its content: by the theorem of Suslin, a co-analytic set is Borel exactly when it is also analytic."
+        },
+        "zh": {
+          "statement": "使 $Q$-正规性与 $Q$-分布正规性一致的基本序列之集 $S=\\{Q\\in\\mathbb N_{\\ge2}^{\\mathbb N}:\\mathcal N(Q)=\\mathcal{DN}(Q)\\}$ 是余解析集：其补集 $\\mathbb N^{\\mathbb N}\\setminus S$ 是 Baire 空间的解析子集。",
+          "title": "康托级数基中正规性与分布正规性一致之集的余解析性",
+          "value": "该断言把问题 1.4 所研究的集合置于余解析层次，这正是博雷尔性问题的意义所在：由 Suslin 定理，余解析集是博雷尔集当且仅当它也是解析集。"
+        }
+      }
+    }
+  }
 }
